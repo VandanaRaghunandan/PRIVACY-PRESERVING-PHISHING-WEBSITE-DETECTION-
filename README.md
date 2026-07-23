@@ -403,38 +403,6 @@ This project is suitable for:
 
 ---
 
-## 🚀 Deployment
-
-### **Local Development**
-```bash
-cd backend
-python -m uvicorn api:app --reload
-```
-
-### **Production** (with Gunicorn)
-```bash
-pip install gunicorn
-gunicorn -w 4 -b 0.0.0.0:8000 api:app
-```
-
-### **Docker** (recommended)
-```dockerfile
-FROM python:3.13
-WORKDIR /app
-COPY requirements.txt .
-RUN pip install -r requirements.txt
-COPY . .
-CMD ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
-```
-
-**Build & Run:**
-```bash
-docker build -t phishing-detector .
-docker run -p 8000:8000 phishing-detector
-```
-
----
-
 ## 📖 Documentation
 
 For detailed documentation, see:
@@ -464,32 +432,4 @@ Contributions are welcome! Areas for enhancement:
 
 ---
 
-## 📄 License
-Copyright (c) 2026 Anirudh Kulkarni
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction...
-```
-
----
-
-## 👤 Author
-
-**Anirudh Kulkarni**  
-GitHub: [@anirudh-3001](https://github.com/anirudh-3001)
-
----
-
-## 🔗 Links
-
-- **Repository**: [https://github.com/anirudh-3001/Cyber_phishing_detection](https://github.com/anirudh-3001/Cyber_phishing_detection)
-- **API Docs**: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) (when running)
-- **Issues**: [GitHub Issues](https://github.com/anirudh-3001/Cyber_phishing_detection/issues)
-
----
-
-**Last Updated**: January 2026  
-**Status**: ✅ Production Ready  
-**Model Type**: Explainable Hybrid Machine Learning System  
-**Model Accuracy**: ~93%
