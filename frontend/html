@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Disaster Alert System</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:Poppins;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#dc2626;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h2{
+margin:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+.banner{
+background:linear-gradient(120deg,#ef4444,#f97316);
+padding:30px;
+text-align:center;
+animation:blink 2s infinite;
+}
+
+@keyframes blink{
+0%{opacity:1}
+50%{opacity:.6}
+100%{opacity:1}
+}
+
+.container{
+padding:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#f87171;
+}
+
+.map{
+margin-top:40px;
+height:300px;
+background:#334155;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:10px;
+}
+
+.emergency{
+margin-top:40px;
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:15px;
+margin-top:40px;
+background:#020617;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🌍 Disaster Alert System</h2>
+<nav>
+<a href="html.html">Home</a>
+<a href="html2">Report Disaster</a>
+</nav>
+</header>
+
+<div class="banner">
+🚨 EMERGENCY ALERT: Heavy rainfall expected in coastal regions. Stay safe.
+</div>
+
+<div class="container">
+
+<h2>Active Disaster Alerts</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌊 Flood Warning</h3>
+<p>Location: Kerala</p>
+<p>Severity: High</p>
+</div>
+
+<div class="card">
+<h3>🔥 Forest Fire</h3>
+<p>Location: Uttarakhand</p>
+<p>Severity: Medium</p>
+</div>
+
+<div class="card">
+<h3>🌪 Cyclone Alert</h3>
+<p>Location: Odisha Coast</p>
+<p>Severity: Critical</p>
+</div>
+
+<div class="card">
+<h3>🌍 Earthquake Risk</h3>
+<p>Location: North-East India</p>
+<p>Severity: Moderate</p>
+</div>
+
+</div>
+
+<div class="map">
+🗺 Disaster Map (API integration later)
+</div>
+
+<div class="emergency">
+<h2>Emergency Contacts</h2>
+<p>📞 National Disaster Helpline: 1078</p>
+<p>🚑 Ambulance: 102</p>
+<p>🚒 Fire Department: 101</p>
+<p>👮 Police: 100</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 Disaster Management System
+</footer>
+
+</body>
+</html>

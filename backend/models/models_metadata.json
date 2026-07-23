@@ -146,7 +146,34 @@
         "note": "Evaluation on unseen test set"
       },
       "status": "active"
+    },
+    {
+      "timestamp": "20260209_192550",
+      "path": "models\\rf_model_20260209_192550.pkl",
+      "created_at": "2026-02-09T19:25:50.176783",
+      "metrics": {
+        "note": "Evaluation on unseen test set"
+      },
+      "status": "active"
+    },
+    {
+      "timestamp": "20260209_193426",
+      "path": "models\\rf_model_20260209_193426.pkl",
+      "created_at": "2026-02-09T19:34:26.206109",
+      "metrics": {
+        "note": "Evaluation on unseen test set"
+      },
+      "status": "active"
+    },
+    {
+      "timestamp": "20260212_110244",
+      "path": "models\\rf_model_20260212_110244.pkl",
+      "created_at": "2026-02-12T11:02:44.373770",
+      "metrics": {
+        "note": "Evaluation on unseen test set"
+      },
+      "status": "active"
     }
   ],
-  "current": "models\\rf_model_20260114_200445.pkl"
+  "current": "models\\rf_model_20260212_110244.pkl"
 }
